@@ -1,0 +1,31 @@
+import time,os
+try:
+    import shutil
+    from colorama import *
+    import tkinter as tk
+    from tkinter import messagebox
+except ImportError:
+    print("Modules not downloaded, Installing...")
+    os.system("pip install colorama")
+    time.sleep(1)
+    
+    
+os.system("cls")
+
+just_fix_windows_console()
+
+def center(text): #Done through AI
+    columns = shutil.get_terminal_size().columns
+    return text.center(columns)
+
+while True:
+    #Printing the header
+    print(Fore.RED + center("=============================================="))
+    print(Fore.CYAN + center("Simple Calculator"))
+    print(Fore.RED + center("=============================================="))
+    
+    print(Fore.YELLOW + center("Please send a blank input to submit."))
+    num=1
+    inp=None
+    while inp!="":
+        inp=int(input(Fore.YELLOW + center("Please Enter Number {num}")))
