@@ -10,10 +10,6 @@ FancyCalc is just a simple project for terminal based color editing through colo
 -  Nested loops for multiple inputs
 
 
-This text you see here is *actually- written in Markdown! To get a feel
-for Markdown's syntax, type some text into the left window and
-watch the results in the right.
-
 ### Tech
 - Python Libraries (os, time, colorama, shutil)
 - dillinger.io used for readme file editing
